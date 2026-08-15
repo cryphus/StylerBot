@@ -1,0 +1,23 @@
+# Секреты и окружение
+.env
+.env.bak
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+*.egg-info/
+
+# Данные и логи
+logs/
+temp/
+*.db
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
